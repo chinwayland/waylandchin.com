@@ -467,6 +467,11 @@
           "type": "string"
         },
         {
+          "name": "field_035",
+          "label": "Arizona teaching certificate (Computer Science)",
+          "type": "string"
+        },
+        {
           "name": "field_021",
           "label": "Label: Master of Business Administration, University of the People",
           "type": "string"
